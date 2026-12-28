@@ -39,6 +39,10 @@ The environment simulates a small organization with three departments: IT, Human
 - Installed Windows Server 2022 Standard Evaluation with Desktop Experience.
 - Configured the local administrator account.
 - Verified successful installation through Server Manager.
+- 
+### Windows Server Dashboard
+
+![Windows Server Dashboard](screenshots/01-servermanagerdashboard.png)
 
 ## 2. Server and Network Configuration
 
@@ -48,6 +52,10 @@ The environment simulates a small organization with three departments: IT, Human
 - Verified network configuration using `ipconfig /all`.
 - Tested connectivity to the virtual network gateway using `ping`.
 
+### Static IP Configuration
+
+![Static IP Configuration](screenshots/02-staticipconfiguration.png)
+
 ## 3. Active Directory and DNS
 
 - Installed the Active Directory Domain Services role.
@@ -56,6 +64,14 @@ The environment simulates a small organization with three departments: IT, Human
 - Configured the integrated DNS service.
 - Verified domain controller configuration through Server Manager.
 - Successfully tested internal hostname resolution using `nslookup`.
+
+### Domain Controller Verification
+
+![Domain Controller Verification](screenshots/06-domain-controller-verification.png)
+
+### DNS Resolution Verification
+
+![DNS Resolution Verification](screenshots/07-dnsresolution-verification.png)
 
 ## 4. Organizational Units and User Management
 
@@ -71,6 +87,10 @@ All employee accounts are fictional and were created exclusively for this lab.
 
 Configured six standard domain user accounts with temporary passwords and password changes required at the next logon.
 
+### Organizational Unit Structure
+
+![Organizational Unit Structure](screenshots/08-organizational-unit-structure.png)
+
 ## 5. Security Group Management
 
 Created three Global Security groups and assigned users according to their departments.
@@ -82,6 +102,10 @@ Created three Global Security groups and assigned users according to their depar
 | Finance_Employees | Finance | 2 |
 
 Verified group membership through Active Directory Users and Computers.
+
+### IT Security Group Membership
+
+![IT Security Group Membership](screenshots/12-ITSecurity-groupmembers.png)
 
 ## 6. Group Policy Configuration
 
@@ -99,6 +123,10 @@ Verified the configured policy through Group Policy Management.
 
 The policy was configured and linked successfully. Client-side enforcement was not tested because the lab consisted of a single Windows Server virtual machine.
 
+### Group Policy Configuration
+
+![Group Policy Configuration](screenshots/15-grouppolicy-configuration.png)
+
 ## 7. Simulated IT Help Desk Tasks
 
 Performed common account administration tasks to simulate an enterprise IT support environment.
@@ -109,6 +137,14 @@ Performed common account administration tasks to simulate an enterprise IT suppo
 | HD-002 | Temporary employee leave | Disabled and subsequently re-enabled the user account | Resolved |
 
 Verified that the re-enabled employee retained their departmental security group membership.
+
+### Password Reset
+
+![Password Reset](screenshots/17-helpdesk-passwordreset.png)
+
+### Account Management
+
+![Account Re-enabled](screenshots/19-helpdesk-accountenabled.png)
 
 ## 8. Troubleshooting
 
@@ -147,6 +183,8 @@ Screenshots were captured throughout the project to document installation, confi
 The screenshots are organized in the `screenshots` directory.
 
 Network identifiers and other potentially identifying information have been redacted for privacy.
+
+[View all 19 project screenshots](screenshots/)
 
 ## 10. Skills Demonstrated
 
