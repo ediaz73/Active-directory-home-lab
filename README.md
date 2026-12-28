@@ -39,7 +39,7 @@ The environment simulates a small organization with three departments: IT, Human
 - Installed Windows Server 2022 Standard Evaluation with Desktop Experience.
 - Configured the local administrator account.
 - Verified successful installation through Server Manager.
-- 
+  
 ### Windows Server Dashboard
 
 ![Windows Server Dashboard](screenshots/01-servermanagerdashboard.png)
